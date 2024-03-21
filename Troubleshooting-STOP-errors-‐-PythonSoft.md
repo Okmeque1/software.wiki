@@ -16,6 +16,8 @@ If the error is : 1E/08, please check your ethernet cabling in the wall and outs
 
 If the error is : 770A, please retry the operation again, reading the above to attempt to determine the source of the error.
 
+If the errors are : 1E/10 or 1E/18, attempt to use the encoder that the file is in or try the other encoder suggested. If the file fails to open using the ANSI encoder, attempt to use the UTF-8 encoder.
+
 ## Why do they happen?
 
 STOP errors can happen if someone has previously tampered with the code, but can also be the user's fault. Here are 5 tips to avoid them : 
