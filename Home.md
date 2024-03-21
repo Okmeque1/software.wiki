@@ -7,6 +7,6 @@ To create an issue, go into the ISSUES page located beneath my name(Okmeque1) an
 To create a PULL REQUEST to edit codes, go into the PULL REQUESTS page located under the repository name(Software).
 
 Contact info : 
--Email : okmeque1@gmail.com - Only use for critical enquiries. Any spam will be blocked.
+-Email : okmeque1.corporation@gmail.com - Only use for critical enquiries. Any spam will be blocked.
 
 →The Okmeque1
