@@ -6,9 +6,9 @@
 
 If the errors are : 0280,0281,0211,0271,0251,05HG,1E/20 the program you downloaded may have been tampered with. Only download Okmeque1 programs from [Okmeque1/Software](https://github.com/Okmeque1/Software) for best compatibility and safety.
 
-If the errors are : 755F,765E,780F, your computer may not be powerful enough due to a lack of RAM(random access memory) or your hard disk may be corrupted. Run CHKDSK /F to check for any drive corruption and back up any data on the disk.
+If the errors are : 755F,765E,780F,0272 your computer may not be powerful enough due to a lack of RAM(random access memory) or your hard disk may be corrupted. Run CHKDSK /F to check for any drive corruption and back up any data on the disk.
 
-If the errors are : 6510A,6510B,0211,0210,0250,0270,0190,0910,0255,1E/10,1E/18 refer to the [error chart](https://github.com/Okmeque1/software/blob/main/PythonSoft/errors.md) for these errors individually. Most of these will point to an input fault. When a program asks for a number, **ENTER A NUMBER**. If a program asks for a word or letter, **ENTER A WORD or a LETTER**. Any time a programs asks you to input something, **ENTER THE CORRECT VALUES DEMANDED.** This will reduce the chance of an error occurring.
+If the errors are : 6510A,6510B,0211,0210,0250,0270,0190,0910,0255,1E/10,1E/18,0272 refer to the [error chart](https://github.com/Okmeque1/software/blob/main/PythonSoft/errors.md) for these errors individually. Most of these will point to an input fault. When a program asks for a number, **ENTER A NUMBER**. If a program asks for a word or letter, **ENTER A WORD or a LETTER**. Any time a programs asks you to input something, **ENTER THE CORRECT VALUES DEMANDED.** This will reduce the chance of an error occurring.
 
 If the errors are : 6510C,0210, check the permissions on your file, hard disk and user account. You may not have the appropriate permissions to do the operation the program wanted to do.
 
